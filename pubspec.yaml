@@ -1,8 +1,7 @@
 name: autosize_text
 description: >-
   Text widget that automatically resizes its font to fit its bounds.
-  A maintained, drop-in successor to auto_size_text with TextScaler support,
-  no TextPainter leaks and full test coverage.
+  Drop-in successor to auto_size_text with TextScaler support and no leaks.
 version: 0.1.0
 homepage: https://github.com/hadiabdullan/autosize_text
 repository: https://github.com/hadiabdullan/autosize_text

@@ -7,6 +7,9 @@ import 'package:flutter/widgets.dart';
 /// Controller that synchronizes the font size of multiple [AutoSizeText]
 /// widgets so they all render at the smallest font size any member needs.
 class AutoSizeGroup {
+  /// Creates an [AutoSizeGroup].
+  AutoSizeGroup();
+
   final Map<State, double> _listeners = <State, double>{};
   final Map<State, VoidCallback> _notifiers = <State, VoidCallback>{};
 
