@@ -1,4 +1,4 @@
-import 'package:autosize_text/autosize_text.dart';
+import 'package:auto_size_text_next/auto_size_text_next.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:leak_tracker_flutter_testing/leak_tracker_flutter_testing.dart';

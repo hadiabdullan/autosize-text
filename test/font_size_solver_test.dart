@@ -1,4 +1,4 @@
-import 'package:autosize_text/src/font_size_solver.dart';
+import 'package:auto_size_text_next/src/font_size_solver.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

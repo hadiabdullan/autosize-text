@@ -1,7 +1,7 @@
-# autosize_text
+# auto_size_text_next
 
-[![pub package](https://img.shields.io/pub/v/autosize_text.svg)](https://pub.dev/packages/autosize_text)
-[![CI](https://github.com/hadiabdullan/autosize_text/actions/workflows/ci.yml/badge.svg)](https://github.com/hadiabdullan/autosize_text/actions/workflows/ci.yml)
+[![pub package](https://img.shields.io/pub/v/auto_size_text_next.svg)](https://pub.dev/packages/auto_size_text_next)
+[![CI](https://github.com/hadiabdullan/autosize-text/actions/workflows/ci.yml/badge.svg)](https://github.com/hadiabdullan/autosize-text/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 Text widget that automatically resizes its font to fit its bounds. A maintained, drop-in successor to `auto_size_text`.
@@ -16,17 +16,17 @@ Text widget that automatically resizes its font to fit its bounds. A maintained,
 
 ## Quick start
 
-Add `autosize_text` to your `pubspec.yaml`:
+Add `auto_size_text_next` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  autosize_text: ^0.1.0
+  auto_size_text_next: ^0.1.0
 ```
 
 Use `AutoSizeText` just like `Text`:
 
 ```dart
-import 'package:autosize_text/autosize_text.dart';
+import 'package:auto_size_text_next/auto_size_text_next.dart';
 
 const AutoSizeText(
   'The text to display',

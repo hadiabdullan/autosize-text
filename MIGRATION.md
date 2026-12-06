@@ -1,20 +1,20 @@
 # Migrating from `auto_size_text`
 
-`autosize_text` is designed as a drop-in replacement for `auto_size_text` 3.0.0.
+`auto_size_text_next` is designed as a drop-in replacement for `auto_size_text` 3.0.0.
 
 ## 1. Update `pubspec.yaml`
 
 ```diff
  dependencies:
 -  auto_size_text: ^3.0.0
-+  autosize_text: ^0.1.0
++  auto_size_text_next: ^0.1.0
 ```
 
 ## 2. Update imports
 
 ```diff
 -import 'package:auto_size_text/auto_size_text.dart';
-+import 'package:autosize_text/autosize_text.dart';
++import 'package:auto_size_text_next/auto_size_text_next.dart';
 ```
 
 Class names (`AutoSizeText`, `AutoSizeText.rich`, `AutoSizeGroup`) and parameter names remain identical.
